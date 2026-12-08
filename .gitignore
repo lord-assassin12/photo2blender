@@ -1,0 +1,6 @@
+out/
+*.blend1
+__pycache__/
+*.pyc
+.DS_Store
+*-quick.png
